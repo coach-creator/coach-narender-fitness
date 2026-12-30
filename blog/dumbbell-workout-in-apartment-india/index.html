@@ -7,7 +7,7 @@
   <title>Dumbbell workout in an apartment in India: what you can build without a rack | Coach Narender</title>
   <meta name="description" content="A dumbbell workout in an apartment in India can cover every major muscle group with two dumbbells and a mat. How to pick the weight and plan the week.">
   <link rel="canonical" href="https://coachnarender.com/blog/dumbbell-workout-in-apartment-india/">
-  <meta name="theme-color" content="#14201c">
+  <meta name="theme-color" content="#b4dbf7">
   <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="Coach Narender" href="https://coachnarender.com/blog/rss.xml">
@@ -26,11 +26,11 @@
   <meta name="twitter:title" content="Dumbbell workout in an apartment in India: what you can build without a rack | Coach Narender">
   <meta name="twitter:description" content="A dumbbell workout in an apartment in India can cover every major muscle group with two dumbbells and a mat. How to pick the weight and plan the week.">
   <meta name="twitter:image" content="https://coachnarender.com/images/blog/strength-at-home.png">
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/figtree-var.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/hanken-grotesk-var.woff2">
   <link rel="preload" as="image" href="/images/blog/strength-at-home.png" fetchpriority="high">
-  <link rel="stylesheet" href="/fonts.css">
-  <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/blog.css">
+  <link rel="stylesheet" href="/fonts.css?v=2">
+  <link rel="stylesheet" href="/style.css?v=2">
+  <link rel="stylesheet" href="/blog.css?v=2">
   <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Article", "headline": "Dumbbell workout in an apartment in India: what you can build without a rack", "description": "A dumbbell workout in an apartment in India can cover every major muscle group with two dumbbells and a mat. How to pick the weight and plan the week.", "image": "https://coachnarender.com/images/blog/strength-at-home.png", "author": {"@type": "Person", "name": "Narender Singh", "url": "https://coachnarender.com/#narender"}, "publisher": {"@type": "Organization", "name": "Coach Narender", "url": "https://coachnarender.com/", "logo": {"@type": "ImageObject", "url": "https://coachnarender.com/images/og-image.jpg"}}, "datePublished": "2026-11-19", "dateModified": "2026-11-19", "mainEntityOfPage": "https://coachnarender.com/blog/dumbbell-workout-in-apartment-india/"}
 </script>
@@ -51,10 +51,10 @@
   <div class="wrap header-inner">
     <a href="/" class="wordmark">Coach Narender</a>
     <nav class="nav" aria-label="Main">
-      <a href="/#method">Method</a>
+      <a href="/#about">About</a>
+      <a href="/#method">How I coach</a>
       <a href="/#stories">Client stories</a>
       <a href="/#reviews">Reviews</a>
-      <a href="/#about">About</a>
       <a href="/#faq">FAQ</a>
       <a href="/blog/" aria-current="page">Blog</a>
     </nav>
@@ -62,10 +62,10 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Sections" hidden>
-    <a href="/#method">Method</a>
+    <a href="/#about">About</a>
+    <a href="/#method">How I coach</a>
     <a href="/#stories">Client stories</a>
     <a href="/#reviews">Reviews</a>
-    <a href="/#about">About</a>
     <a href="/#faq">FAQ</a>
     <a href="/blog/" aria-current="page">Blog</a>
   </nav>
@@ -154,46 +154,15 @@
     var btn = document.querySelector('.menu-toggle');
     var nav = document.getElementById('mobile-nav');
     if (!btn || !nav) return;
-    var phoneNav = window.matchMedia('(max-width: 640px)');
-    if (phoneNav.matches && !nav.querySelector('.mobile-nav-clip')) {
-      var clip = document.createElement('div');
-      clip.className = 'mobile-nav-clip';
-      while (nav.firstChild) clip.appendChild(nav.firstChild);
-      nav.appendChild(clip);
-    }
-    function finishClose() {
-      if (!nav.classList.contains('is-open')) nav.hidden = true;
-    }
     function setOpen(open) {
+      nav.hidden = !open;
       btn.setAttribute('aria-expanded', String(open));
       btn.textContent = open ? 'Close' : 'Menu';
-      if (!phoneNav.matches) {
-        nav.hidden = !open;
-        return;
-      }
-      if (open) {
-        nav.hidden = false;
-        requestAnimationFrame(function () {
-          requestAnimationFrame(function () { nav.classList.add('is-open'); });
-        });
-        return;
-      }
-      nav.classList.remove('is-open');
-      var timer = setTimeout(finishClose, 420);
-      nav.addEventListener('transitionend', function done(e) {
-        if (e.propertyName !== 'grid-template-rows') return;
-        clearTimeout(timer);
-        nav.removeEventListener('transitionend', done);
-        finishClose();
-      });
     }
-    btn.addEventListener('click', function () {
-      if (!phoneNav.matches) { setOpen(nav.hidden); return; }
-      setOpen(nav.hidden || !nav.classList.contains('is-open'));
-    });
-    nav.addEventListener('click', function (e) {
-      var t = e.target;
-      if (t && t.closest && t.closest('a')) setOpen(false);
+    btn.addEventListener('click', function () { setOpen(nav.hidden); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !nav.hidden) { setOpen(false); btn.focus(); }
     });
   })();
 </script>

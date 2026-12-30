@@ -24,20 +24,35 @@
   <meta name="description" content="How Coach Narender collects, uses and protects the information you share.">
   <link rel="canonical" href="https://coachnarender.com/privacy.html">
   <link rel="icon" type="image/png" href="images/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/hanken-grotesk-var.woff2">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a href="/" class="wordmark">Coach Narender</a>
-      <a class="btn btn-small" href="/#book">Book an assessment</a>
-    </div>
-  </header>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="/" class="wordmark">Coach Narender</a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#about">About</a>
+      <a href="/#method">How I coach</a>
+      <a href="/#stories">Client stories</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+    <a class="btn btn-small" href="/#book"><span class="label-long">Book an assessment</span><span class="label-short">Book</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Sections" hidden>
+    <a href="/#about">About</a>
+    <a href="/#method">How I coach</a>
+    <a href="/#stories">Client stories</a>
+    <a href="/#reviews">Reviews</a>
+    <a href="/#faq">FAQ</a>
+    <a href="/blog/">Blog</a>
+  </nav>
+</header>
 
-  <main class="policy wrap narrow">
+  <main class="policy wrap">
     <h1>Privacy Policy</h1>
     <p class="updated">Last updated: 23 October 2026</p>
 
@@ -88,5 +103,22 @@
       </nav>
     </div>
   </footer>
+<script>
+  (function () {
+    var btn = document.querySelector('.menu-toggle');
+    var nav = document.getElementById('mobile-nav');
+    if (!btn || !nav) return;
+    function setOpen(open) {
+      nav.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'Close' : 'Menu';
+    }
+    btn.addEventListener('click', function () { setOpen(nav.hidden); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !nav.hidden) { setOpen(false); btn.focus(); }
+    });
+  })();
+</script>
 </body>
 </html>

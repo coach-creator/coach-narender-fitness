@@ -374,14 +374,22 @@
         button.disabled = true;
         button.textContent = 'Sending...';
         var body = new URLSearchParams({ name: name, email: email, phone: phone, city: city, page: location.href });
-        fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: body })
+        fetch(ENDPOINT, { method: 'POST', body: body })
+          .then(function (res) { return res.text().then(function (t) { if (!res.ok || t.trim() !== 'ok') throw new Error('not saved'); }); })
           .then(function () {
             form.reset();
             show('Thank you, ' + name.split(' ')[0] + '. Our team will contact you shortly.', true);
             if (window.gtag) gtag('event', 'generate_lead', { method: 'booking_form' });
           })
           .catch(function () {
-            show('Something went wrong. Please message on WhatsApp or call instead.', false);
+            show('Your request did not go through. Please ', false);
+            [['message on WhatsApp', 'https://wa.me/919311381774?text=Hi%20Narender%2C%20I%27d%20like%20to%20book%20an%20assessment.'], ['call', 'tel:+919311381774']].forEach(function (l, i) {
+              var link = document.createElement('a');
+              link.href = l[1];
+              link.textContent = l[0];
+              status.append(i ? ' or ' : '', link);
+            });
+            status.append(' instead.');
           })
           .finally(function () {
             button.disabled = false;

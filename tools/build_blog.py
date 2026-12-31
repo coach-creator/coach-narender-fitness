@@ -1016,7 +1016,7 @@ def render_article(post: dict, out: Path) -> str:
         <p class="rail-label">Next step</p>
         <h2>Book an assessment</h2>
         <p>One to one at your home in Gurugram.</p>
-        <a class="btn" href="/#book">Book an assessment{ARROW}</a>
+        <a class="btn" href="https://wa.me/919311381774?text=Hi%20Narender%2C%20I%27d%20like%20to%20book%20an%20assessment." target="_blank" rel="noopener">Book on WhatsApp{ARROW}</a>
       </div>
       {read_next}
     </aside>'''

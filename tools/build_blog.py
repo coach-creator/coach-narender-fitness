@@ -811,7 +811,7 @@ def safe_url(url: str) -> bool:
 
 
 def absolutize(url: str) -> str:
-    if url.startswith(("http://", "https://", "mailto:", "#", "/")):
+    if url.startswith(("http://", "https://", "mailto:", "tel:", "#", "/")):
         return url
     return "/" + url.lstrip("./")
 

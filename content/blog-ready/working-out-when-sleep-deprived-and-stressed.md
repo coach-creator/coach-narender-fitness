@@ -1,7 +1,7 @@
 ---
-title: Working out when sleep deprived and stressed, and when to scale back
+title: "Should you work out when sleep deprived? When to scale back"
 slug: working-out-when-sleep-deprived-and-stressed
-description: Working out when sleep deprived and stressed? Cut the session back to mobility and breathing, guard your sleep, and know when tiredness needs a doctor.
+description: "Exercising while sleep deprived? After one bad night, keep it light: mobility, slow breathing, easy movement. When to scale back or see a doctor."
 keyword: working out when sleep deprived and stressed
 type: why-you-fall-off
 publish_date: 2026-11-14

@@ -1,7 +1,7 @@
 ---
-title: Workout recovery time after 40 and how many rest days you need
+title: "Muscle recovery time after 40: how many rest days you need"
 slug: workout-recovery-time-after-40
-description: Workout recovery time after 40: a full day between sessions for the same muscles, one day off a week, and the signs you need more rest.
+description: "Muscle recovery time after 40: leave a full day before training the same muscles again, take one day off a week, and know the signs you need more."
 keyword: workout recovery time after 40
 type: science-made-simple
 publish_date: 2026-11-15

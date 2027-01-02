@@ -1,7 +1,7 @@
 ---
-title: "Twice a week strength training results: is it enough after 35?"
+title: "Is lifting weights twice a week enough? What to expect after 35"
 slug: twice-a-week-strength-training-results
-description: "Twice a week strength training results after 35: what the guidelines say, what two sessions can do, and how to set up a minimal full body week."
+description: "Is lifting weights twice a week enough? For most healthy adults, yes, if you train the whole body with effort. What results to expect and how to plan it."
 keyword: twice a week strength training results
 type: fits-your-calendar
 publish_date: 2026-11-18

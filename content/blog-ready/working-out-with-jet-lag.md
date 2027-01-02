@@ -1,7 +1,7 @@
 ---
-title: "Working out with jet lag after a work trip: train or scale back?"
+title: "Should you work out with jet lag? What to do on the first day"
 slug: working-out-with-jet-lag
-description: "Working out with jet lag? Scale back to walks, mobility and short easy sessions until your sleep settles, then return to your normal training."
+description: "Working out with jet lag? Skip the hard session on day one. Take walks, mobility and short easy sessions until your sleep settles, then build back up."
 keyword: working out with jet lag
 type: fits-your-calendar
 publish_date: 2026-11-17

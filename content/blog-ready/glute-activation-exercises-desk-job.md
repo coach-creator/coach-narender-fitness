@@ -1,7 +1,7 @@
 ---
-title: "Glute activation exercises for a desk job: wake up tired glutes"
+title: "Glute exercises for a desk job: 4 moves if you sit all day"
 slug: glute-activation-exercises-desk-job
-description: "Glute activation exercises for a desk job: what dead butt syndrome is, four simple moves Cleveland Clinic suggests, and how to sit better."
+description: "Glute exercises for a desk job: one squeeze you can do while sitting at your desk, three moves for the floor, and how to sit better."
 keyword: glute activation exercises desk job
 type: pain-and-posture
 publish_date: 2026-11-15

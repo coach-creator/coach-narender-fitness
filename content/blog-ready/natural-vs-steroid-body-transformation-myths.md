@@ -1,7 +1,7 @@
 ---
-title: "Natural vs steroid body transformation myths: what a 40-year-old should expect"
+title: "Natural body vs steroid body: what to expect after 40"
 slug: natural-vs-steroid-body-transformation-myths
-description: "Natural vs steroid body transformation myths: why teen influencer bodies mislead you after 40, and what real natural strength progress looks like."
+description: "Natural body vs steroid body: why teen influencer bodies mislead you after 40, and what real natural strength progress looks like."
 keyword: natural vs steroid body transformation myths
 type: science-made-simple
 publish_date: 2026-11-16

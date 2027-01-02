@@ -1,7 +1,7 @@
 ---
-title: How much protein for people who sit all day in India
+title: "Protein requirement for Indian adults who sit all day"
 slug: protein-for-people-who-sit-all-day
-description: Protein for people who sit all day: what ICMR recommends per kilo, why quality matters more than grams, and how to build a better office lunch.
+description: "Protein requirement for Indian adults: ICMR recommends 0.83 g per kg a day, about 54 g at 65 kg. Why quality matters more, and a better office lunch."
 keyword: protein for people who sit all day
 type: fits-your-calendar
 publish_date: 2026-11-13
